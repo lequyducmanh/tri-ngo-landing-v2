@@ -9,7 +9,7 @@
 <meta property="og:title" content="Tri Ngộ – Tĩnh tâm 1 ngày ở Chùa Địa Tạng Phi Lai">
 <meta property="og:description" content="Một ngôi chùa, trọn một ngày. Mỗi Chủ nhật, đón tại Nhà hát Âu Cơ.">
 <meta property="og:image" content="images/san-soi.jpg">
-<meta name="theme-color" content="#F5F3EC">
+<meta name="theme-color" content="#FAF6EE">
 <link rel="icon" href="tri-ngo-enso-trang.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,7 @@
   --leaf-500:#5B9A3A;
   --leaf-400:#7DB552;
   --bud:#BCCB7E;
-  --petal:#F5F3EC;
+  --petal:#FAF6EE;
   --pollen:#E8C64A;
 
   --leaf-ink:#3B7524;
@@ -54,21 +54,11 @@ img{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit}
 
-/* ---------- Nền: ảnh toàn cảnh chùa, làm mờ, phủ nâu gỗ + xanh lá ---------- */
-.backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden}
-.backdrop img{width:100%;height:100%;object-fit:cover;filter:blur(14px) saturate(1.1);transform:scale(1.12)}
-.backdrop::after{content:"";position:absolute;inset:0;
-  background:
-    radial-gradient(60% 50% at 10% 6%, rgba(125,181,82,.30), transparent 70%),
-    radial-gradient(50% 40% at 94% 96%, rgba(232,198,74,.22), transparent 70%),
-    linear-gradient(180deg, rgba(245,243,236,.72), rgba(245,243,236,.86));}
-
 /* ---------- Khung ứng dụng kính mờ ---------- */
 .frame{
   max-width:1360px;margin:28px auto;padding:22px 26px 34px 112px;position:relative;
-  border-radius:40px;background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.7);
-  backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);
-  box-shadow:0 40px 120px rgba(74,44,28,.16), inset 0 1px 0 rgba(255,255,255,.9);
+  border-radius:40px;background:#FDFAF4;border:1px solid rgba(74,44,28,.08);
+  box-shadow:0 30px 90px rgba(74,44,28,.08);
 }
 .glass{background:var(--glass);border:1px solid var(--line);border-radius:var(--r-lg);
   backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);
@@ -111,8 +101,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .hero-card{position:relative;min-height:600px;border-radius:var(--r-xl);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .hero-card > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero-card::before{content:"";position:absolute;inset:0;
-  background:linear-gradient(100deg, rgba(250,248,242,.96) 0%, rgba(250,248,242,.9) 44%, rgba(250,248,242,.4) 66%, rgba(250,248,242,0) 84%),
-             linear-gradient(0deg, rgba(250,248,242,.55) 0%, transparent 30%)}
+  background:linear-gradient(100deg, rgba(250,246,238,.96) 0%, rgba(250,246,238,.9) 44%, rgba(250,246,238,.4) 66%, rgba(250,246,238,0) 84%),
+             linear-gradient(0deg, rgba(250,246,238,.55) 0%, transparent 30%)}
 .hero-card > img{object-position:70% center}
 .hero-card > img,.quote > img,.book-info > img.bg{z-index:0}
 .hero-card::before,.quote::before,.book-info::before{z-index:1}
@@ -232,7 +222,7 @@ section.block{padding-top:96px}
 /* Dải trích dẫn */
 .quote{position:relative;margin-top:96px;border-radius:var(--r-xl);overflow:hidden;min-height:420px;display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--line)}
 .quote > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.quote::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 50%, rgba(250,248,242,.9), rgba(250,248,242,.72))}
+.quote::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 50%, rgba(250,246,238,.9), rgba(250,246,238,.72))}
 .quote .in{position:relative;padding:60px 30px;max-width:760px}
 .quote img.enso{width:64px;height:64px;margin:0 auto 18px;opacity:.9}
 .quote h2{margin:0;font-size:clamp(30px,4.2vw,54px);font-weight:700;line-height:1.2;letter-spacing:-.02em}
@@ -300,7 +290,7 @@ details p{margin:0;padding:0 22px 20px;color:var(--text-2)}
 .book{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}
 .book-info{padding:34px;border-radius:var(--r-xl);position:relative;overflow:hidden}
 .book-info > img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.book-info::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,248,242,.78),rgba(250,248,242,.94))}
+.book-info::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,246,238,.78),rgba(250,246,238,.94))}
 .book-info > *:not(.bg){position:relative}
 .book-info h2{margin:10px 0 14px;font-size:clamp(28px,3.4vw,42px);font-weight:700;line-height:1.2;letter-spacing:-.02em}
 .book-info p{color:var(--text-2)}
@@ -382,7 +372,7 @@ footer small{display:block;color:var(--text-3);font-size:12.5px;letter-spacing:.
   .top-actions .icon-btn.hide-sm{display:none}
   .hero-card{min-height:0;background:var(--petal)}
   .hero-card > img{height:330px;bottom:auto;object-position:62% center}
-  .hero-card::before{background:linear-gradient(180deg, rgba(250,248,242,0) 0%, rgba(250,248,242,.2) 120px, rgba(250,248,242,.85) 215px, var(--petal) 290px)}
+  .hero-card::before{background:linear-gradient(180deg, rgba(250,246,238,0) 0%, rgba(250,246,238,.2) 120px, rgba(250,246,238,.85) 215px, var(--petal) 290px)}
   .hero-body{padding:220px 22px 0}
   .hero .lead{font-size:15.5px}
   .loc-bar{margin:22px 16px 16px;padding:12px 12px 12px 16px}
@@ -452,7 +442,6 @@ footer small{display:block;color:var(--text-3);font-size:12.5px;letter-spacing:.
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
 </svg>
 
-<div class="backdrop" aria-hidden="true"><img src="images/toan-canh.jpg" alt=""></div>
 
 <div class="frame">
 
