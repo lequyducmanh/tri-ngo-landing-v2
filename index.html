@@ -53,7 +53,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 <!-- ===================== THANH ĐIỀU HƯỚNG ===================== -->
 <style>
 .nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:32px;padding:22px var(--pad);color:var(--ivory);transition:background .35s,color .35s,padding .35s,box-shadow .35s}
-.nav.solid{background:rgba(250,246,238,.9);color:var(--wood);padding-top:14px;padding-bottom:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--rule)}
+.nav.solid{background:rgba(250,246,238,.97);color:var(--wood);padding-top:14px;padding-bottom:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--rule)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:24px}
 .brand img{width:34px;height:34px}
 .brand .dark,.nav.solid .brand .light{display:none}
@@ -619,8 +619,8 @@ footer small{display:block;font-family:var(--serif);font-style:italic;font-size:
 
   /* Thanh điều hướng đổi nền khi rời hero */
   const nav=$('#nav'), hero=$('#top');
-  const navIO=new IntersectionObserver(([e])=>nav.classList.toggle('solid',!e.isIntersecting),{rootMargin:'-80px 0px 0px 0px'});
-  navIO.observe(hero);
+  const setNav=()=>nav.classList.toggle('solid',scrollY>8);
+  addEventListener('scroll',setNav,{passive:true}); setNav();
 
   /* Slider hero */
   const slides=$$('.slide'), texts=$$('#heroText > div'), cards=$$('.card'), DUR=7000;
