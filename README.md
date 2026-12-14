@@ -1,0 +1,31 @@
+# Tri Ngộ – Landing page (bản kính mờ, tông gỗ – lá)
+
+Landing page cho tour tĩnh tâm 1 ngày: Hà Nội – Chùa Địa Tạng Phi Lai Tự.
+Bản dựng lại từ [tri-ngo-landing](https://github.com/lequyducmanh/tri-ngo-landing), theo phong cách giao diện kính mờ (glassmorphism).
+
+- Trang chính: `index.html` (HTML/CSS/JS thuần, không cần build)
+- Ảnh: `images/`
+- Logo Enso: `logo.svg`, `tri-ngo-enso-den.png`, `tri-ngo-enso-trang.svg`
+
+## Bảng màu (lấy từ ảnh hoa trước hiên gỗ)
+
+| Biến | Màu | Dùng cho |
+|---|---|---|
+| `--wood-900` | `#1B120C` | Nền nâu gỗ |
+| `--wood-700` | `#4A2C1C` | Gỗ cửa |
+| `--tile` | `#B8714C` | Ngói đất nung |
+| `--leaf-500` | `#5B9A3A` | Lá xanh – nút chính, mục đang chọn |
+| `--bud` | `#BCCB7E` | Nụ non – icon, nhãn phụ |
+| `--petal` | `#F5F3EC` | Cánh hoa trắng – chữ |
+| `--pollen` | `#E8C64A` | Nhụy vàng – giờ, giá, điểm nhấn |
+
+## Ghi chú
+- Danh sách chuyến trong form tự tính 4 Chủ nhật tới, bỏ chuyến đã qua 12:00 thứ Năm (giờ chốt danh sách).
+- Form chưa gửi dữ liệu về đâu: khi bấm gửi, trang soạn sẵn tin nhắn giữ chỗ để khách sao chép và gửi qua Zalo.
+
+## Cần cập nhật trước khi quảng bá
+- Số Zalo, hotline, fanpage, tên đơn vị tổ chức (đang để trong ngoặc vuông)
+- Nối form với nơi nhận dữ liệu (Google Form, Zalo OA…) nếu muốn nhận đăng ký tự động
+- Thay các ảnh có watermark bằng ảnh tự chụp
+
+Xem trực tuyến: https://lequyducmanh.github.io/tri-ngo-landing-v2/
