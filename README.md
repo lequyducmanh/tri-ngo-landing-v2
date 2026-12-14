@@ -1,7 +1,7 @@
-# Tri Ngộ – Landing page (bản kính mờ, tông gỗ – lá)
+# Tri Ngộ – Landing page (bản ảnh toàn màn hình, nền trắng ngà)
 
 Landing page cho tour tĩnh tâm 1 ngày: Hà Nội – Chùa Địa Tạng Phi Lai Tự.
-Bản dựng lại từ [tri-ngo-landing](https://github.com/lequyducmanh/tri-ngo-landing), theo phong cách giao diện kính mờ (glassmorphism).
+Bản dựng lại từ [tri-ngo-landing](https://github.com/lequyducmanh/tri-ngo-landing), theo phong cách tạp chí du lịch: ảnh chùa toàn màn hình tự chuyển cảnh, số lớn chữ có chân, hàng thẻ kính mờ ở đáy; nội dung bên dưới trên nền trắng ngà.
 
 - Trang chính: `index.html` (HTML/CSS/JS thuần, không cần build)
 - Ảnh: `images/`
