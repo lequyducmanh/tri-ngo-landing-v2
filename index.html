@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tri Ngộ – Hành trình tĩnh tâm 1 ngày ở Chùa Địa Tạng Phi Lai</title>
 <meta name="claude:search" content="Landing page cho tour tĩnh tâm một ngày từ Hà Nội đến Chùa Địa Tạng Phi Lai. Đầu trang là ảnh chùa toàn màn hình tự chuyển cảnh với số lớn và hàng thẻ kính mờ ở đáy; bên dưới là lịch trình, chi phí, hỏi đáp và form giữ chỗ trên nền trắng ngà. Phong cách tạp chí du lịch với chữ có chân thanh mảnh.">
-<meta name="description" content="Tour tĩnh tâm 1 ngày mỗi Chủ nhật: Hà Nội – Chùa Địa Tạng Phi Lai. Thiền, nghe giảng pháp, cơm chay nhà chùa, thiền trà, tản bộ rừng thông. 590.000đ/khách, tối đa 27 khách.">
+<meta name="description" content="Một ngày về Chùa Địa Tạng Phi Lai cùng CLB Phật tử Địa Tạng Phi Lai Tự: thiền trà, nghe Quý Thầy giảng, cơm chay nhà chùa, lên núi chiêm bái khu cấm địa, lễ cầu an. Mỗi Chủ nhật, đón tại Nhà hát Âu Cơ.">
 <meta property="og:title" content="Tri Ngộ – Tĩnh tâm 1 ngày ở Chùa Địa Tạng Phi Lai">
-<meta property="og:description" content="Một ngôi chùa, trọn một ngày. Mỗi Chủ nhật, đón tại Nhà hát Âu Cơ.">
+<meta property="og:description" content="Về chùa như con cháu về thăm nhà. Mỗi Chủ nhật, đón tại Nhà hát Âu Cơ.">
 <meta property="og:image" content="images/chanh-dien.jpg">
 <meta name="theme-color" content="#FAF6EE">
-<link rel="icon" href="tri-ngo-enso-trang.svg">
+<link rel="icon" href="tri-ngo-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -55,7 +55,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;gap:32px;padding:22px var(--pad);color:var(--ivory);transition:background .35s,color .35s,padding .35s,box-shadow .35s}
 .nav.solid{background:rgba(250,246,238,.97);color:var(--wood);padding-top:14px;padding-bottom:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--rule)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:24px}
-.brand img{width:34px;height:34px}
+.brand img{height:42px;width:auto}
 .brand .dark,.nav.solid .brand .light{display:none}
 .nav.solid .brand .dark{display:block}
 .nav ul{display:flex;gap:30px;list-style:none;margin:0 0 0 auto;padding:0;font-size:15px;letter-spacing:.02em}
@@ -65,14 +65,15 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .hero .btn-line:hover,.nav:not(.solid) .btn-line:hover,.band .btn-line:hover{background:var(--ivory);color:var(--wood);border-color:var(--ivory)}
 .nav.solid .btn-line:hover{background:var(--wood);color:var(--ivory);border-color:var(--wood)}
 .nav .btn-line{min-height:42px;padding:8px 24px}
-@media(max-width:900px){.nav ul{display:none}.nav .btn-line{margin-left:auto}}
+@media(max-width:1120px){.nav ul{display:none}.nav .btn-line{margin-left:auto}}
 </style>
 <header class="nav" id="nav">
-  <a class="brand" href="#top"><img class="light" src="tri-ngo-enso-trang.svg" alt=""><img class="dark" src="logo.svg" alt="">Tri Ngộ</a>
+  <a class="brand" href="#top" aria-label="Tri Ngộ – về đầu trang"><img class="light" src="tri-ngo-logo-sang.svg" alt=""><img class="dark" src="tri-ngo-logo.svg" alt="">Tri Ngộ</a>
   <ul>
-    <li><a href="#vi-sao">Vì sao</a></li>
+    <li><a href="#vi-sao">Tinh thần</a></li>
     <li><a href="#khong-gian">Không gian</a></li>
-    <li><a href="#hanh-trinh">Hành trình</a></li>
+    <li><a href="#nhan-duyen">Nhân duyên</a></li>
+    <li><a href="#hanh-trinh">Thời khóa</a></li>
     <li><a href="#chi-phi">Chi phí</a></li>
     <li><a href="#cau-hoi">Hỏi đáp</a></li>
   </ul>
@@ -171,19 +172,20 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 
   <div class="hero-copy">
     <div class="stack" id="heroText">
-      <div class="on"><div class="idx"><span class="num">01</span><span class="ln"></span><span class="where">Chánh điện</span></div><h1 class="big">Và hành trình tĩnh tâm bắt đầu…</h1></div>
-      <div><div class="idx"><span class="num">02</span><span class="ln"></span><span class="where">Sân sỏi trắng</span></div><p class="big">Một ngôi chùa, trọn một ngày</p></div>
-      <div><div class="idx"><span class="num">03</span><span class="ln"></span><span class="where">Bồ Tát Địa Tạng</span></div><p class="big">Lễ Tam Bảo trong tiếng chuông sớm</p></div>
-      <div><div class="idx"><span class="num">04</span><span class="ln"></span><span class="where">Rừng thông Phi Lai</span></div><p class="big">Tản bộ qua rừng thông, không cần vội</p></div>
-      <div><div class="idx"><span class="num">05</span><span class="ln"></span><span class="where">Đại Bi Tháp</span></div><p class="big">Ngồi yên giữa vườn lá, nghe lòng mình</p></div>
+      <div class="on"><div class="idx"><span class="num">01</span><span class="ln"></span><span class="where">Chánh điện</span></div><h1 class="big">Về chùa như con cháu về thăm nhà</h1></div>
+      <div><div class="idx"><span class="num">02</span><span class="ln"></span><span class="where">Sân sỏi trắng</span></div><p class="big">Một ngày tu học thảnh thơi, nhẹ nhàng</p></div>
+      <div><div class="idx"><span class="num">03</span><span class="ln"></span><span class="where">Bồ Tát Địa Tạng</span></div><p class="big">Lễ Tam Bảo, gửi lời cầu an cho người thân</p></div>
+      <div><div class="idx"><span class="num">04</span><span class="ln"></span><span class="where">Rừng thông Phi Lai</span></div><p class="big">Lên núi, tìm về dấu tích chư Tổ</p></div>
+      <div><div class="idx"><span class="num">05</span><span class="ln"></span><span class="where">Đại Bi Tháp</span></div><p class="big">Lắng lòng giữa chốn thiền môn</p></div>
     </div>
     <div class="trip">
       <span>Mỗi Chủ nhật · Chùa Địa Tạng Phi Lai</span>
-      <span>Đón 06:30 tại Nhà hát Âu Cơ</span>
+      <span>Đón 06:40 tại Nhà hát Âu Cơ</span>
+      <span>Cùng CLB Phật tử Địa Tạng Phi Lai Tự</span>
     </div>
     <div class="hero-cta">
       <a class="btn-line light" href="#dat-cho">Giữ chỗ <span data-next-sunday>Chủ nhật này</span></a>
-      <a class="link-under" href="#hanh-trinh">Xem hành trình <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
+      <a class="link-under" href="#hanh-trinh">Xem thời khóa <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 
@@ -220,8 +222,12 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 </style>
 
 <main>
-<!-- VÌ SAO -->
+<!-- TINH THẦN -->
 <style>
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0 0 64px;padding:30px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,70px);line-height:1;color:var(--wood)}
+.stats b i{font-style:normal;color:var(--tile)}
+.stats span{display:block;margin-top:10px;color:var(--ink-2);font-weight:300}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
 .why article{border-top:1px solid var(--wood);padding-top:26px}
 .why h3{font-size:28px;margin-bottom:12px}
@@ -229,18 +235,23 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .why p{margin:0;color:var(--ink-2);font-weight:300}
 .why-img{margin-top:64px;display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:minmax(0,1fr);gap:6px;height:min(62vw,520px)}
 .why-img img{width:100%;height:100%;object-fit:cover;border-radius:6px}
-@media(max-width:900px){.why{grid-template-columns:1fr;gap:28px}.why-img{grid-template-columns:1fr 1fr;height:300px}}
+@media(max-width:900px){.why,.stats{grid-template-columns:1fr;gap:28px}.why-img{grid-template-columns:1fr 1fr;height:300px}}
 </style>
 <section class="sec" id="vi-sao">
   <div class="head rv">
     <span class="n">01</span>
-    <div><span class="lab">Vì sao là Tri Ngộ</span><h2>Không phải một chuyến hành hương vội vã</h2></div>
-    <p>Nhiều tour chùa trong ngày ghé hai, ba điểm, ăn trưa ở nhà hàng và luôn phải nhìn đồng hồ. Tri Ngộ chọn làm ngược lại: một ngôi chùa, trọn một ngày, đủ thời gian để bạn thật sự dừng lại.</p>
+    <div><span class="lab">Tinh thần hành trình</span><h2>Một ngày trở về nương tựa chốn thiền môn</h2></div>
+    <p>Không phải chuyến vãn cảnh dừng ở sân chùa chụp ảnh rồi rời đi. Được sự cho phép của Sư Phụ và sự đồng hành của Quý Thầy, mỗi người đến đều được đón tiếp như con cháu thân thiết về thăm nhà, sống trọn trong nhịp khóa tu thảnh thơi, nhẹ nhàng và sâu lắng.</p>
+  </div>
+  <div class="stats rv">
+    <div><b>Thế kỷ <i>XI</i></b><span>Mạch nguồn lịch sử từ thời nhà Lý</span></div>
+    <div><b><i>300</i>+ năm</b><span>Nền móng chùa cổ còn lưu giữ trên núi</span></div>
+    <div><b><i>27</i> khách</b><span>Tối đa mỗi chuyến, để ngày tu học được trọn vẹn</span></div>
   </div>
   <div class="why">
-    <article class="rv"><h3>Một nơi, <i>trọn một ngày</i></h3><p>Hơn sáu tiếng ở chùa Địa Tạng Phi Lai. Không chạy điểm, không phải nhìn đồng hồ.</p></article>
-    <article class="rv"><h3>Sống như <i>người trong chùa</i></h3><p>Ngồi thiền, nghe giảng pháp, ăn cơm nhà chùa, chép kinh, uống trà cùng nhau.</p></article>
-    <article class="rv"><h3>Đoàn nhỏ, <i>nhịp chậm</i></h3><p>Tối đa 27 khách mỗi chuyến. Xe yên tĩnh, HDV am hiểu Phật pháp và đi cùng cả ngày.</p></article>
+    <article class="rv"><h3>Tiếp cận <i>không gian đặc biệt</i></h3><p>Quý Thầy dẫn dắt tìm hiểu lịch sử và kiến trúc chùa. Đoàn được hành hương lên núi, vào khu cấm địa và các công trình trên núi theo hướng dẫn của nhà chùa.</p></article>
+    <article class="rv"><h3>Nhịp ngày <i>tự nhiên</i></h3><p>Sáng lắng đọng với thiền trà, ngồi thiền thảnh thơi. Trưa ấm áp bên bếp nhà chùa. Chiều háo hức lên núi, chiêm bái khu cấm địa, lễ cầu an, chép kinh hoặc nghe giảng.</p></article>
+    <article class="rv"><h3>Hữu duyên <i>gặp gỡ</i></h3><p>CLB Phật tử Địa Tạng Phi Lai Tự kết nối Phật tử và người hữu duyên, đón chào như con cháu về nhà. Hành trình chính thống, được sự cho phép của Sư Phụ.</p></article>
   </div>
   <div class="why-img rv">
     <img src="images/san-soi.jpg" alt="Sân sỏi trắng và lối đá trước chánh điện" loading="lazy">
@@ -279,32 +290,44 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
   </div>
 </section>
 
-<!-- TRẢI NGHIỆM -->
+<!-- NHÂN DUYÊN -->
 <style>
-.exp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--wood)}
-.exp article{padding:30px 28px 10px 0;border-right:1px solid var(--rule)}
-.exp article+article{padding-left:28px}
-.exp article:last-child{border-right:0}
-.exp small{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--pollen-ink)}
-.exp h3{font-size:25px;margin:10px 0 12px}
-.exp p{margin:0;color:var(--ink-2);font-weight:300;font-size:16px}
-@media(max-width:1000px){.exp{grid-template-columns:1fr 1fr}.exp article{border-right:0;padding-left:0!important;border-bottom:1px solid var(--rule);padding-bottom:28px}}
-@media(max-width:560px){.exp{grid-template-columns:1fr}}
+.nd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.nd article{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:30px 0;border-top:1px solid var(--rule)}
+.nd article:nth-child(-n+2){border-top-color:var(--wood)}
+.nd .k{font-family:var(--serif);font-size:40px;line-height:1;color:var(--tile);opacity:.75}
+.nd h3{font-size:25px;margin-bottom:10px}
+.nd p{margin:0;color:var(--ink-2);font-weight:300;font-size:16px}
+.cauan{margin-top:48px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--ivory-2);border-radius:6px;overflow:hidden}
+.cauan img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.cauan .tx{padding:clamp(28px,4vw,60px);align-self:center}
+.cauan .lab{font-size:14px;letter-spacing:.06em;color:var(--leaf-ink)}
+.cauan h3{font-size:clamp(28px,3vw,40px);margin:10px 0 18px}
+.cauan p{margin:0;color:var(--ink-2);font-weight:300}
+@media(max-width:900px){.nd{grid-template-columns:1fr}.nd article:nth-child(2){border-top-color:var(--rule)}.cauan{grid-template-columns:1fr}.cauan img{min-height:240px;aspect-ratio:16/10}}
 </style>
-<section class="sec" id="trai-nghiem">
+<section class="sec" id="nhan-duyen">
   <div class="head rv">
     <span class="n">03</span>
-    <div><span class="lab">Trải nghiệm</span><h2>Bốn khoảng lặng trong ngày</h2></div>
+    <div><span class="lab">Nội dung hành trình</span><h2>Những nhân duyên quý báu</h2></div>
   </div>
-  <div class="exp rv">
-    <article><small>Buổi sáng</small><h3>Thiền và nghe giảng pháp</h3><p>Ngồi yên trong Thiền đường, theo tiếng chuông mà thả lỏng thân tâm, rồi lắng nghe quý Thầy giảng một bài pháp ngắn, gần với đời sống.</p></article>
-    <article><small>Buổi trưa</small><h3>Bữa chay trong chánh niệm</h3><p>Mâm cơm thanh đạm do bếp nhà chùa nấu. Ăn chậm, cất điện thoại, tự dọn mâm bát như người trong chùa.</p></article>
-    <article><small>Nghỉ trưa</small><h3>Chép kinh, thiền trà</h3><p>Buổi trưa yên tĩnh trong thư viện chùa: đọc sách hoặc chép vài dòng kinh. Đầu giờ chiều, cả đoàn ngồi lại bên chén trà.</p></article>
-    <article><small>Buổi chiều</small><h3>Tản bộ rừng thông</h3><p>Đi chậm qua rừng thông, điện Sơn Thần, Phủ Mẫu và đồi sim. Không cần nói chuyện, chỉ cần bước.</p></article>
+  <div class="nd rv">
+    <article><span class="k">01</span><div><h3>Chiêm bái khu cấm địa và dấu tích chư Tổ trên núi</h3><p>Men theo lối nhỏ lên núi cùng Quý Thầy, tìm về dấu vết tu tập của các vị sư tổ qua từng thời kỳ: nền chùa Trung cổ, con đường cuộc đời Đức Phật, những ngôi nhà đất tu tập ẩn mình trong núi, đồi sim, điện Mẫu, dãy 18 vị La Hán và Nhà Đất Trúc Pháp Am.</p></div></article>
+    <article><span class="k">02</span><div><h3>Lắng lòng bên nền móng chùa cổ 300 năm tuổi</h3><p>Cảm nhận sự tiếp nối bền bỉ của đời sống tâm linh từ thời nhà Lý (thế kỷ XI), giữa không gian tĩnh lặng của rừng thông, sân sỏi trắng và nhịp thời khóa nhà chùa.</p></div></article>
+    <article><span class="k">03</span><div><h3>Thiền trà, ngồi thiền và nghe Quý Thầy giảng dạy</h3><p>Bắt đầu buổi sáng bằng sự an nhiên, lắng nghe lời chia sẻ tường tận về lịch sử, kiến trúc chùa và cách ứng dụng lời Phật dạy vào đời sống thường nhật.</p></div></article>
+    <article><span class="k">04</span><div><h3>Gặp gỡ, gắn kết cùng Quý Thầy và con cháu chùa</h3><p>Quý Thầy trực tiếp đón tiếp, hướng dẫn thời khóa, giúp mỗi người thêm gần gũi và thấu hiểu nếp sống thiền môn.</p></div></article>
+  </div>
+  <div class="cauan rv">
+    <img src="images/dai-bi-thap.jpg" alt="Tượng Quan Âm giữa vườn lá trong Đại Bi Tháp" loading="lazy">
+    <div class="tx">
+      <span class="lab">Cầu an cho người thân</span>
+      <h3>Gửi gắm tâm nguyện, kể cả khi người thân không thể đi cùng</h3>
+      <p>Với những gia đình có cha mẹ, người thân đang đau ốm, mệt mỏi hoặc gặp khó khăn trong cuộc sống, chuyến đi là dịp hướng tâm cầu an, gửi gắm những nguyện ước tốt đẹp trong các thời khóa trang nghiêm của chùa. Ngay cả khi người thân không trực tiếp có mặt, đây cũng là cách cùng kết duyên lành và gửi mong cầu sức khỏe, bình an về gia đình.</p>
+    </div>
   </div>
 </section>
 
-<!-- HÀNH TRÌNH -->
+<!-- THỜI KHÓA -->
 <style>
 .journey{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:start}
 .journey figure{margin:0;position:sticky;top:100px}
@@ -312,33 +335,34 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .journey figcaption{margin-top:12px;font-size:14px;color:var(--ink-3)}
 .phase{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--leaf-ink);padding:26px 0 6px}
 .phase:first-child{padding-top:0}
-.step{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.step{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--rule)}
 .step .t{font-family:var(--serif);font-size:30px;line-height:1.1;color:var(--pollen-ink);font-variant-numeric:lining-nums tabular-nums}
+.step .t small{display:block;margin-top:6px;font-family:var(--sans);font-size:14px;color:var(--ink-3)}
 .step b{display:block;font-weight:500;font-size:18px;line-height:1.4}
 .step span{color:var(--ink-2);font-weight:300;font-size:16px}
-@media(max-width:900px){.journey{grid-template-columns:1fr;gap:36px}.journey figure{position:relative;top:0}.journey figure img{aspect-ratio:16/10}.step{grid-template-columns:84px minmax(0,1fr);gap:16px}.step .t{font-size:24px}}
+@media(max-width:900px){.journey{grid-template-columns:1fr;gap:36px}.journey figure{position:relative;top:0}.journey figure img{aspect-ratio:16/10}.step{grid-template-columns:88px minmax(0,1fr);gap:16px}.step .t{font-size:24px}}
 </style>
 <section class="sec" id="hanh-trinh">
   <div class="head rv">
     <span class="n">04</span>
-    <div><span class="lab">Hành trình</span><h2>Một Chủ nhật, từ 06:30 đến 17:30</h2></div>
-    <p>Lịch trình được giãn rộng có chủ ý: mỗi hoạt động đều có khoảng nghỉ, để không ai phải vội.</p>
+    <div><span class="lab">Thời khóa một ngày</span><h2>Một Chủ nhật, từ 06:40 đến 17:30</h2></div>
+    <p>Nhịp ngày thong thả, theo thời khóa và sự sắp xếp của Quý Thầy.</p>
   </div>
   <div class="journey">
-    <figure class="rv"><img src="images/dia-tang.jpg" alt="Tôn tượng Bồ Tát Địa Tạng trong điện thờ, hai bên là lọ hoa cúc vàng và mâm quả phật thủ" loading="lazy"><figcaption>08:45 · Lễ Tam Bảo trước Bồ Tát Địa Tạng</figcaption></figure>
+    <figure class="rv"><img src="images/dia-tang.jpg" alt="Tôn tượng Bồ Tát Địa Tạng trong điện thờ, hai bên là lọ hoa cúc vàng và mâm quả phật thủ" loading="lazy"><figcaption>Buổi sáng · Lễ Tam Bảo trước Bồ Tát Địa Tạng</figcaption></figure>
     <div class="rv">
-      <div class="phase">Buổi sáng</div>
-      <div class="step"><span class="t">06:30</span><div><b>Đón khách tại Nhà hát Âu Cơ</b><span>Điểm danh, nhận nước và khăn lạnh. Xe lăn bánh lúc 07:00.</span></div></div>
-      <div class="step"><span class="t">08:45</span><div><b>Đến chùa, lễ Tam Bảo</b><span>Vãn cảnh sân sỏi trắng, lên núi thăm điện Dược Sư.</span></div></div>
-      <div class="step"><span class="t">10:00</span><div><b>Thiền và nghe giảng pháp</b><span>Tại Thiền đường, khoảng 75 phút.</span></div></div>
-      <div class="phase">Buổi trưa</div>
-      <div class="step"><span class="t">11:30</span><div><b>Cơm chay nhà chùa</b><span>Dùng bữa trong chánh niệm, tự dọn mâm bát.</span></div></div>
-      <div class="step"><span class="t">12:15</span><div><b>Nghỉ trưa</b><span>Đọc sách hoặc chép kinh tại thư viện chùa.</span></div></div>
-      <div class="phase">Buổi chiều</div>
-      <div class="step"><span class="t">13:30</span><div><b>Thiền trà</b><span>Cả đoàn ngồi lại bên chén trà.</span></div></div>
-      <div class="step"><span class="t">14:15</span><div><b>Tản bộ rừng thông</b><span>Qua điện Sơn Thần, Phủ Mẫu và đồi sim.</span></div></div>
-      <div class="step"><span class="t">15:30</span><div><b>Lên xe về Hà Nội</b><span>Nhận set quà bình an trên xe.</span></div></div>
-      <div class="step"><span class="t">~17:30</span><div><b>Về đến Nhà hát Âu Cơ</b><span>Có thể muộn hơn nếu tắc đường chiều Chủ nhật.</span></div></div>
+      <div class="phase">Lên đường</div>
+      <div class="step"><span class="t">06:40<small>– 07:00</small></span><div><b>Đón đoàn tại Nhà hát Âu Cơ</b><span>Ổn định chỗ ngồi, mời nước lọc và khăn ướt. Phổ biến nhẹ nhàng tinh thần chuyến đi, rồi khởi hành về chùa.</span></div></div>
+      <div class="step"><span class="t">08:30<small>– 08:45</small></span><div><b>Đến Chùa Địa Tạng Phi Lai</b><span>Quý Thầy và CLB Phật tử đón tiếp. Ổn định trang phục và tâm thế.</span></div></div>
+      <div class="phase">Buổi sáng · An nhiên và thảnh thơi</div>
+      <div class="step"><span class="t">08:45<small>– 11:30</small></span><div><b>Lễ Tam Bảo, thiền trà, ngồi thiền</b><span>Thiền trà và ngồi thiền thảnh thơi trong không gian thanh tịnh. Sinh hoạt Phật pháp hoặc nghe giảng. Tự do chụp ảnh, tham quan cảnh chùa.</span></div></div>
+      <div class="phase">Buổi trưa · Ấm cúng và chánh niệm</div>
+      <div class="step"><span class="t">11:30<small>– 13:30</small></span><div><b>Cơm chay tại bếp nhà chùa</b><span>Ăn uống chánh niệm và tự dọn khay bát sau bữa ăn. Nghỉ ngơi thư thả, tản bộ nhẹ nhàng.</span></div></div>
+      <div class="phase">Buổi chiều · Khám phá và chiêm nghiệm</div>
+      <div class="step"><span class="t">13:30<small>– 15:30</small></span><div><b>Hành hương lên núi, chiêm bái khu cấm địa</b><span>Tham quan các công trình trên núi, nghe Quý Thầy chia sẻ về lịch sử, kiến trúc và thời khóa của chùa. Tham gia lễ cầu an, chép kinh tùy theo thời khóa và sắp xếp của Quý Thầy.</span></div></div>
+      <div class="step"><span class="t">15:30<small>– 15:45</small></span><div><b>Lễ tạ và tri ân</b><span>Lễ tạ, tri ân Quý Thầy. Lên xe về Hà Nội và nhận quà cảm ơn đã đồng hành.</span></div></div>
+      <div class="phase">Trở về</div>
+      <div class="step"><span class="t">17:15<small>– 17:30</small></span><div><b>Về đến Nhà hát Âu Cơ</b><span>Trả khách tại đường Nguyễn Hồng, kết thúc một ngày trọn vẹn.</span></div></div>
     </div>
   </div>
 </section>
@@ -357,10 +381,10 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
   <img src="images/cau-go.jpg" alt="" loading="lazy">
   <div class="in">
     <div class="num">“</div>
-    <h2>Đi chậm lại một ngày, để nghe rõ lòng mình</h2>
+    <h2>Khoảnh khắc đến chùa, trọn vẹn một ngày</h2>
     <div class="hero-cta">
       <a class="btn-line" href="#dat-cho">Giữ chỗ hành trình</a>
-      <a class="link-under" href="#hanh-trinh">Xem lịch trình <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
+      <a class="link-under" href="#hanh-trinh">Xem thời khóa <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -390,33 +414,33 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 <section class="sec" id="chi-phi">
   <div class="head rv">
     <span class="n">05</span>
-    <div><span class="lab">Chi phí</span><h2>Một mức giá, trọn vẹn cả ngày</h2></div>
-    <p>Mọi trải nghiệm trong ngày đã nằm trong một mức giá. Không phụ thu, không phát sinh.</p>
+    <div><span class="lab">Gói tham gia</span><h2>Một mức giá, trọn vẹn cả ngày</h2></div>
+    <p>Mọi thời khóa trong ngày đã nằm trong một mức giá. Không phụ thu, không phát sinh.</p>
   </div>
   <div class="price-grid">
     <div class="price-box rv">
-      <span class="lbl">Vé tham dự · Chủ nhật</span>
-      <div class="price"><b>590.000</b><span>VNĐ / khách</span></div>
+      <span class="lbl">Gói tham gia · Chủ nhật hằng tuần</span>
+      <div class="price"><b>690.000</b><span>VNĐ / người</span></div>
       <ul class="ticks">
-        <li><svg class="i"><use href="#i-check"/></svg>Trọn gói, không phát sinh</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Trọn gói một ngày, không phát sinh</li>
         <li><svg class="i"><use href="#i-check"/></svg>Thanh toán sau khi xác nhận chỗ</li>
         <li><svg class="i"><use href="#i-check"/></svg>Tối đa 27 khách mỗi chuyến</li>
       </ul>
       <a class="btn-solid" href="#dat-cho">Giữ chỗ Chủ nhật này <svg class="i"><use href="#i-arrow"/></svg></a>
-      <p class="note">Hoàn 100% nếu hủy trước 12:00 thứ Năm.</p>
+      <p class="note">Hoàn 100% nếu hủy trước 3 ngày.</p>
     </div>
     <div class="incl rv">
       <h3>Đã bao gồm</h3>
       <ul>
-        <li><i>i.</i>Xe du lịch đời mới, đưa đón Hà Nội – chùa – Hà Nội</li>
-        <li><i>ii.</i>Hướng dẫn viên am hiểu Phật pháp, đi cùng suốt ngày</li>
-        <li><i>iii.</i>Buổi thiền, nghe giảng pháp và thiền trà</li>
+        <li><i>i.</i>Xe du lịch đời mới khứ hồi Hà Nội – chùa – Hà Nội; lái xe không hút thuốc, chỉ mở nhạc thiền nhẹ nhàng</li>
+        <li><i>ii.</i>Hướng dẫn viên đồng hành suốt ngày</li>
+        <li><i>iii.</i>Thời khóa cùng Quý Thầy: thiền trà, ngồi thiền, nghe giảng, lễ cầu an, chép kinh</li>
         <li><i>iv.</i>Bữa trưa chay tại bếp nhà chùa</li>
-        <li><i>v.</i>Nước uống và khăn lạnh trên xe</li>
-        <li><i>vi.</i>Bảo hiểm du lịch, mức 50 triệu đồng</li>
-        <li><i>vii.</i>Set quà bình an: vòng tay gỗ, thiệp, bánh lộc</li>
+        <li><i>v.</i>Nước uống (2 chai 350 ml) và khăn ướt</li>
+        <li><i>vi.</i>Bảo hiểm du lịch gói 50 triệu đồng</li>
+        <li><i>vii.</i>Bộ quà mang logo Tri Ngộ: vòng tay, thiệp lời chúc, bánh nhỏ, túi quà</li>
       </ul>
-      <p class="ex"><b>Chưa bao gồm:</b> chi phí cá nhân, công đức và thắp hương (tùy tâm).</p>
+      <p class="ex"><b>Chưa bao gồm:</b> chi phí cá nhân, công đức (tùy tâm).</p>
     </div>
   </div>
 </section>
@@ -443,20 +467,19 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
       <span class="lab">Trước khi đi</span>
       <h2>Chuẩn bị nhẹ nhàng</h2>
       <ul class="prep">
-        <li>Trang phục kín đáo, lịch sự, che vai và đầu gối.</li>
-        <li>Giày đế bằng, dễ đi bộ: có đoạn lên núi và tản bộ rừng thông.</li>
-        <li>Mùa nắng mang nón hoặc ô; mùa đông thêm một lớp áo khoác.</li>
-        <li>Để điện thoại ở chế độ im lặng trong Thiền đường.</li>
+        <li>Quần áo kín đáo, lịch sự; ưu tiên đồ lam hoặc trang phục màu nhã nhặn.</li>
+        <li>Giày thể thao hoặc giày bệt êm chân để thuận tiện lên núi và vào khu cấm địa.</li>
+        <li>Giữ trật tự, đi nhẹ nói khẽ để tôn trọng không gian tu học của nhà chùa.</li>
+        <li>Thứ Bảy, hướng dẫn viên sẽ gọi xác nhận và gửi vị trí điểm đón qua Zalo.</li>
       </ul>
     </div>
     <div class="rv">
       <span class="lab">Chính sách hủy</span>
       <h2>Rõ ràng từ đầu</h2>
-      <p class="policy-sub">Áp dụng cho chuyến Chủ nhật, tính theo thời điểm bạn báo hủy</p>
-      <div class="prow"><b>Trước 12:00 thứ Năm</b><span class="p g">100%</span><span>Hoàn 100% hoặc dời sang chuyến khác</span></div>
-      <div class="prow"><b>12:00 thứ Năm – 12:00 thứ Bảy</b><span class="p y">50%</span><span>Hoàn 50% hoặc dời sang chuyến sau một lần</span></div>
-      <div class="prow"><b>Sau 12:00 thứ Bảy, hoặc không đến</b><span class="p r">0%</span><span>Không hoàn; có thể chuyển chỗ cho người khác</span></div>
-      <div class="prow"><b>Tri Ngộ hủy hoặc dời chuyến</b><span class="p g">100%</span><span>Hoàn 100% hoặc bảo lưu sang chuyến sau</span></div>
+      <p class="policy-sub">Danh sách chốt lúc 12:00 trưa thứ Sáu trước ngày khởi hành</p>
+      <div class="prow"><b>Hủy trước 3 ngày</b><span class="p g">100%</span><span>Hoàn 100% hoặc dời sang Chủ nhật tuần sau</span></div>
+      <div class="prow"><b>Hủy trước 24 giờ</b><span class="p y">50%</span><span>Hoàn 50%, do Tri Ngộ đã đặt cọc xe</span></div>
+      <div class="prow"><b>Chuyến chưa đủ 10 khách</b><span class="p g">Dời</span><span>Tri Ngộ thông báo dời lịch hoặc ghép chuyến</span></div>
     </div>
   </div>
 </section>
@@ -479,11 +502,13 @@ details p{margin:0;padding:0 60px 24px 0;color:var(--ink-2);font-weight:300}
     <p>Chưa thấy câu trả lời bạn cần? Nhắn Zalo [SỐ ZALO], Tri Ngộ sẽ trả lời bạn.</p>
   </div>
   <div class="faq rv">
-    <details open><summary>Tôi chưa từng thiền, có theo được không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Được. HDV hướng dẫn từ những bước đầu tiên. Bạn chỉ cần ngồi yên, thả lỏng và lắng nghe.</p></details>
-    <details><summary>Tôi không theo đạo Phật, có tham gia được không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Được. Chương trình mở cho mọi người, chỉ cần tôn trọng nếp sinh hoạt của nhà chùa.</p></details>
-    <details><summary>Người lớn tuổi đi có mệt không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Lịch trình đi chậm và có giờ nghỉ trưa. Đoạn lên núi có thể bỏ qua để nghỉ ở khu sân sỏi.</p></details>
-    <details><summary>Nếu chưa đủ khách thì sao?<svg class="i"><use href="#i-plus"/></svg></summary><p>Tri Ngộ chốt danh sách lúc 12:00 thứ Năm. Nếu chuyến phải dời, bạn được hoàn 100% hoặc bảo lưu sang chuyến sau.</p></details>
-    <details><summary>Có đón ở điểm khác không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Hiện Tri Ngộ chỉ đón và trả khách tại Nhà hát Âu Cơ, đường Nguyễn Hồng, Đống Đa.</p></details>
+    <details open><summary>Ai tổ chức chương trình này?<svg class="i"><use href="#i-plus"/></svg></summary><p>Chương trình do CLB Phật tử Địa Tạng Phi Lai Tự cùng Tri Ngộ tổ chức, dưới sự cho phép và tin tưởng của Sư Phụ, có Quý Thầy trực tiếp đồng hành.</p></details>
+    <details><summary>Tôi chưa từng thiền, có theo được không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Được. Quý Thầy và hướng dẫn viên hướng dẫn từ những bước đầu tiên. Bạn chỉ cần ngồi yên, thả lỏng và lắng nghe.</p></details>
+    <details><summary>Tôi không theo đạo Phật, có tham gia được không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Được. Chương trình đón mọi người hữu duyên, chỉ cần tôn trọng nếp sinh hoạt của nhà chùa.</p></details>
+    <details><summary>Tôi muốn cầu an cho cha mẹ không đi cùng được không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Được. Bạn có thể hướng tâm cầu an cho người thân trong các thời khóa của chùa, kể cả khi người thân không có mặt. Hãy cho Tri Ngộ biết khi giữ chỗ.</p></details>
+    <details><summary>Người lớn tuổi đi có mệt không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Nhịp ngày thong thả và có giờ nghỉ trưa. Buổi chiều có đoạn lên núi, nên mang giày êm chân và báo trước cho Tri Ngộ nếu sức khỏe cần lưu ý.</p></details>
+    <details><summary>Nếu chưa đủ khách thì sao?<svg class="i"><use href="#i-plus"/></svg></summary><p>Tri Ngộ chốt danh sách lúc 12:00 trưa thứ Sáu. Từ 10 khách trở lên, chuyến khởi hành như kế hoạch; dưới 10 khách, Tri Ngộ sẽ thông báo dời lịch hoặc ghép chuyến.</p></details>
+    <details><summary>Có đón ở điểm khác không?<svg class="i"><use href="#i-plus"/></svg></summary><p>Hiện Tri Ngộ chỉ đón và trả khách tại văn phòng Nhà hát Âu Cơ, đường Nguyễn Hồng, Đống Đa.</p></details>
   </div>
 </section>
 
@@ -526,7 +551,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.card:focus-visible{o
   </div>
   <div class="book">
     <div class="book-info rv">
-      <p>Để lại thông tin, Tri Ngộ sẽ gọi lại để xác nhận và hướng dẫn đặt cọc. Mỗi chuyến tối đa 27 khách, danh sách chốt lúc 12:00 thứ Năm.</p>
+      <p>Để lại thông tin, Tri Ngộ sẽ gọi lại để xác nhận và hướng dẫn đặt cọc. Mỗi chuyến tối đa 27 khách, danh sách chốt lúc 12:00 trưa thứ Sáu.</p>
       <div class="contact"><span>Zalo</span><b>[SỐ ZALO]</b></div>
       <div class="contact"><span>Hotline</span><b>[SỐ ĐIỆN THOẠI]</b></div>
       <div class="contact"><span>Fanpage</span><b>[TÊN FANPAGE]</b></div>
@@ -540,10 +565,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.card:focus-visible{o
         <div class="field full"><label for="chuyen">Chuyến khởi hành</label>
           <select id="chuyen" name="chuyen"><option>Chủ nhật 20/12/2026</option><option>Chủ nhật 27/12/2026</option><option>Chủ nhật 03/01/2027</option></select>
         </div>
-        <div class="field full"><label for="ghi-chu">Ghi chú cho Tri Ngộ (không bắt buộc)</label><textarea id="ghi-chu" name="ghi-chu" placeholder="Sức khỏe, ăn uống, câu hỏi…"></textarea></div>
+        <div class="field full"><label for="ghi-chu">Ghi chú cho Tri Ngộ (không bắt buộc)</label><textarea id="ghi-chu" name="ghi-chu" placeholder="Sức khỏe, người thân muốn cầu an, câu hỏi…"></textarea></div>
       </div>
       <div class="form-foot">
-        <small>590.000đ / khách · Chưa cần thanh toán lúc này</small>
+        <small>690.000đ / người · Chưa cần thanh toán lúc này</small>
         <button class="btn-solid" type="submit">Gửi đăng ký giữ chỗ <svg class="i"><use href="#i-arrow"/></svg></button>
       </div>
       <div class="result" id="result" role="status" aria-live="polite">
@@ -560,6 +585,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.card:focus-visible{o
 <style>
 footer{margin-top:130px;border-top:1px solid var(--rule);padding:56px var(--pad) 40px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
 footer .brand{color:var(--wood);margin-bottom:14px}
+footer .brand img{height:56px}
 footer p{margin:0;color:var(--ink-2);font-size:15.5px;font-weight:300}
 footer small{display:block;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--leaf-ink);margin-bottom:6px}
 .copy{grid-column:1/-1;color:var(--ink-3);font-size:14px;padding-top:24px;border-top:1px solid var(--rule)}
@@ -567,11 +593,11 @@ footer small{display:block;font-family:var(--serif);font-style:italic;font-size:
 </style>
 <footer>
   <div>
-    <a class="brand" href="#top"><img src="logo.svg" alt="">Tri Ngộ</a>
-    <p>Hành trình tĩnh tâm 1 ngày, Hà Nội – Chùa Địa Tạng Phi Lai Tự</p>
-    <p style="margin-top:8px;color:var(--ink-3)">Đơn vị tổ chức: [TÊN ĐƠN VỊ / GIẤY PHÉP LỮ HÀNH]</p>
+    <a class="brand" href="#top"><img src="tri-ngo-logo.svg" alt="">Tri Ngộ</a>
+    <p>Chương trình 1 ngày Hà Nội – Chùa Địa Tạng Phi Lai Tự – Hà Nội</p>
+    <p style="margin-top:8px;color:var(--ink-3)">Đơn vị phối hợp triển khai: CLB Phật tử Địa Tạng Phi Lai Tự, dưới sự cho phép và tin tưởng của Sư Phụ.</p>
   </div>
-  <div><small>Điểm đón</small><p>Nhà hát Âu Cơ, đường Nguyễn Hồng, Đống Đa, Hà Nội</p></div>
+  <div><small>Điểm đón</small><p>Văn phòng Nhà hát Âu Cơ, đường Nguyễn Hồng, Đống Đa, Hà Nội</p></div>
   <div><small>Điểm đến</small><p>Chùa Địa Tạng Phi Lai Tự, Thanh Liêm, Ninh Bình (trước là Hà Nam)</p></div>
   <div class="copy">© <span id="yr">2026</span> Tri Ngộ</div>
 </footer>
@@ -607,10 +633,10 @@ footer small{display:block;font-family:var(--serif);font-style:italic;font-size:
   const fmt=d=>pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear();
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Chủ nhật còn nhận khách (danh sách chốt 12:00 thứ Năm) */
+  /* Chủ nhật còn nhận khách (danh sách chốt 12:00 trưa thứ Sáu) */
   const sundays=n=>{const now=new Date(),out=[],d=new Date(now.getFullYear(),now.getMonth(),now.getDate());
     d.setDate(d.getDate()+(7-d.getDay())%7);
-    while(out.length<n){const c=new Date(d);c.setDate(d.getDate()-3);c.setHours(12,0,0,0);if(now<c)out.push(new Date(d));d.setDate(d.getDate()+7);}
+    while(out.length<n){const c=new Date(d);c.setDate(d.getDate()-2);c.setHours(12,0,0,0);if(now<c)out.push(new Date(d));d.setDate(d.getDate()+7);}
     return out;};
   const list=sundays(4), sel=$('#chuyen');
   sel.innerHTML=list.map((d,i)=>'<option>Chủ nhật '+fmt(d)+(i?'':' (gần nhất)')+'</option>').join('');

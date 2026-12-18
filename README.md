@@ -1,11 +1,11 @@
 # Tri Ngộ – Landing page (bản ảnh toàn màn hình, nền trắng ngà)
 
-Landing page cho tour tĩnh tâm 1 ngày: Hà Nội – Chùa Địa Tạng Phi Lai Tự.
+Landing page cho chương trình 1 ngày Hà Nội – Chùa Địa Tạng Phi Lai Tự – Hà Nội, do CLB Phật tử Địa Tạng Phi Lai Tự cùng Tri Ngộ tổ chức.
 Bản dựng lại từ [tri-ngo-landing](https://github.com/lequyducmanh/tri-ngo-landing), theo phong cách tạp chí du lịch: ảnh chùa toàn màn hình tự chuyển cảnh, số lớn chữ có chân, hàng thẻ kính mờ ở đáy; nội dung bên dưới trên nền trắng ngà.
 
 - Trang chính: `index.html` (HTML/CSS/JS thuần, không cần build)
 - Ảnh: `images/`
-- Logo Enso: `logo.svg`, `tri-ngo-enso-den.png`, `tri-ngo-enso-trang.svg`
+- Logo hoa sen – mái chùa (vector): `tri-ngo-logo.svg` (nâu, cho nền sáng), `tri-ngo-logo-sang.svg` (ngà, cho nền ảnh)
 
 ## Bảng màu (lấy từ ảnh hoa trước hiên gỗ)
 
@@ -20,11 +20,11 @@ Bản dựng lại từ [tri-ngo-landing](https://github.com/lequyducmanh/tri-ng
 | `--pollen` | `#E8C64A` | Nhụy vàng – giờ, giá, điểm nhấn |
 
 ## Ghi chú
-- Danh sách chuyến trong form tự tính 4 Chủ nhật tới, bỏ chuyến đã qua 12:00 thứ Năm (giờ chốt danh sách).
+- Danh sách chuyến trong form tự tính 4 Chủ nhật tới, bỏ chuyến đã qua 12:00 trưa thứ Sáu (giờ chốt danh sách).
 - Form chưa gửi dữ liệu về đâu: khi bấm gửi, trang soạn sẵn tin nhắn giữ chỗ để khách sao chép và gửi qua Zalo.
 
 ## Cần cập nhật trước khi quảng bá
-- Số Zalo, hotline, fanpage, tên đơn vị tổ chức (đang để trong ngoặc vuông)
+- Số Zalo, hotline, fanpage (đang để trong ngoặc vuông)
 - Nối form với nơi nhận dữ liệu (Google Form, Zalo OA…) nếu muốn nhận đăng ký tự động
 - Thay các ảnh có watermark bằng ảnh tự chụp
 
