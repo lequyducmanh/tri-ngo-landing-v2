@@ -28,7 +28,7 @@
   --pad:clamp(20px,6vw,96px);
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
 body{margin:0;background:var(--ivory);color:var(--wood);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;font-variant-numeric:lining-nums}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -82,7 +82,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 
 <!-- ===================== HERO TOÀN MÀN HÌNH ===================== -->
 <style>
-.hero{position:relative;height:100svh;min-height:640px;color:var(--ivory);overflow:hidden;display:flex;flex-direction:column;background:#1E140D}
+.hero{position:relative;min-height:100vh;min-height:100svh;color:var(--ivory);overflow:hidden;display:flex;flex-direction:column;background:#1E140D}
 .slides{position:absolute;inset:0}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
 .slide.on{opacity:1}
@@ -95,7 +95,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
              linear-gradient(90deg,rgba(24,16,10,.8) 0%,rgba(24,16,10,.52) 36%,rgba(24,16,10,.1) 68%,rgba(24,16,10,0) 100%),
              linear-gradient(0deg,rgba(24,16,10,.88) 0%,rgba(24,16,10,.35) 26%,rgba(24,16,10,0) 46%),
              linear-gradient(180deg,rgba(24,16,10,.55) 0%,rgba(24,16,10,0) 18%)}
-.hero-copy{position:relative;z-index:2;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(96px,14vh,140px) var(--pad) clamp(18px,3vh,36px)}
+.hero-copy{position:relative;z-index:2;flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;padding:clamp(112px,15vh,150px) var(--pad) clamp(22px,3.5vh,40px)}
 .stack{display:grid}
 .stack > div{grid-area:1/1;visibility:hidden}
 .stack > div.on{visibility:visible}
@@ -145,21 +145,23 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stro
 .card.on .bar{animation:fill var(--dur,7s) linear forwards}
 .hero.paused .card.on .bar{animation-play-state:paused}
 @keyframes fill{to{width:calc(100% + 2px)}}
-.card .tx{padding-right:16px}
+.card .tx{padding-right:26px}
 @media(max-width:1560px){.card img{width:64px;height:50px}.card .row{gap:12px}}
 @media(max-width:1500px){.card .k{display:none}.card .tx{padding-right:0}.card b{font-size:15px}.card small{font-size:13px}.card{padding:14px 12px}.card img{width:54px;height:44px}.card .row{gap:10px}}
+@media(max-width:1180px){
+  .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin:0 calc(-1*var(--pad));padding:0 var(--pad);scroll-padding:0 var(--pad);scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .card{flex:0 0 262px;scroll-snap-align:start;padding:16px}
+  .card img{width:70px;height:50px}
+}
 @media(max-width:900px){
   .dock-top .lab{display:none}.dock-top{justify-content:flex-end;margin-bottom:10px}
-  .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin:0 calc(-1*var(--pad));padding:0 var(--pad);scrollbar-width:none}
-  .cards::-webkit-scrollbar{display:none}
-  .card{flex:0 0 240px;scroll-snap-align:start}
-  .card img{width:70px;height:50px}
   .hero::after{background:linear-gradient(180deg,rgba(24,16,10,.6) 0%,rgba(24,16,10,.55) 40%,rgba(24,16,10,.9) 100%)}
   .trip{display:grid}.trip span+span{border-left:0;border-top:1px solid rgba(250,246,238,.2)}.trip span{padding:8px 16px;white-space:normal}
   .idx .where,.idx .ln{display:none}
-  .card .k{display:block}.card{padding:16px}
+  .card{padding:16px}
 }
-@media(max-height:720px) and (min-width:901px){.trip span{padding:8px 16px}.card{height:86px;padding:12px 14px}.card.on{height:112px}.card img{height:48px}}
+@media(max-height:720px) and (min-width:1181px){.trip span{padding:8px 16px}.card{height:86px;padding:12px 14px}.card.on{height:112px}.card img{height:48px}}
 </style>
 <section class="hero" id="top" aria-label="Giới thiệu">
   <div class="slides" aria-hidden="true">
@@ -652,12 +654,13 @@ footer small{display:block;font-family:var(--serif);font-style:italic;font-size:
   const slides=$$('.slide'), texts=$$('#heroText > div'), cards=$$('.card'), DUR=7000;
   let cur=0, timer=null, paused=false;
   hero.style.setProperty('--dur',DUR/1000+'s');
+  const cardsBox=$('#cards');
   const go=i=>{
     cur=(i+slides.length)%slides.length;
     [slides,texts,cards].forEach(arr=>arr.forEach((el,k)=>el.classList.toggle('on',k===cur)));
     $('#cur').textContent=pad(cur+1);
     const bar=cards[cur].querySelector('.bar'); bar.style.animation='none'; bar.offsetWidth; bar.style.animation='';
-    if(innerWidth<=900) cards[cur].scrollIntoView({behavior:reduce?'auto':'smooth',block:'nearest',inline:'start'});
+    if(cardsBox.scrollWidth>cardsBox.clientWidth){const c=cards[cur];cardsBox.scrollTo({left:c.offsetLeft-cardsBox.offsetLeft-parseFloat(getComputedStyle(cardsBox).paddingLeft),behavior:reduce?'auto':'smooth'});}
     restart();
   };
   const restart=()=>{clearTimeout(timer); if(!reduce&&!paused) timer=setTimeout(()=>go(cur+1),DUR);};
@@ -666,7 +669,6 @@ footer small{display:block;font-family:var(--serif);font-style:italic;font-size:
     c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(i);}});
   });
   $$('.ctrl [data-step]').forEach(b=>b.addEventListener('click',()=>go(cur+ +b.dataset.step)));
-  const cardsBox=$('#cards');
   cardsBox.addEventListener('mouseenter',()=>{paused=true;hero.classList.add('paused');clearTimeout(timer);});
   cardsBox.addEventListener('mouseleave',()=>{paused=false;hero.classList.remove('paused');go(cur);});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(timer);else restart();});
